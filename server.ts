@@ -3,5 +3,5 @@ import express from "express"
 
 
 async function checkLatestVisits() {
-    
+    console.log("Hello World!")
 }
